@@ -1,9 +1,27 @@
 {
-  "generated_at": "2026-05-16T16:56:42.410377+00:00",
-  "count": 631,
+  "generated_at": "2026-05-16T17:03:45.093297+00:00",
+  "count": 633,
   "speed_limit": 50.0,
   "camera": "front",
   "detections": [
+    {
+      "event_id": "1778950910.675074-8251z4",
+      "timestamp": "2026-05-16T17:01:50.753864",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 23.7,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778950695.25641-rt91mf",
+      "timestamp": "2026-05-16T16:58:15.256410",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 11.2,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
     {
       "event_id": "1778950297.122741-9nf9iz",
       "timestamp": "2026-05-16T16:51:37.356851",
