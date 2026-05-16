@@ -1,0 +1,19 @@
+:{$PORT:80} {
+    root * /srv
+    file_server browse=false
+    encode gzip
+    try_files {path} /index.html
+
+    # Long cache for snapshots (they never change once published)
+    @snapshots path /snapshots/*
+    header @snapshots Cache-Control "public, max-age=31536000, immutable"
+
+    # No cache for the HTML and data JSON so updates show up immediately
+    @nocache path /index.html / /data.json
+    header @nocache Cache-Control "no-cache, must-revalidate"
+
+    log {
+        output stdout
+        format console
+    }
+}

@@ -1,0 +1,5687 @@
+{
+  "generated_at": "2026-05-16T16:56:42.410377+00:00",
+  "count": 631,
+  "speed_limit": 50.0,
+  "camera": "front",
+  "detections": [
+    {
+      "event_id": "1778950297.122741-9nf9iz",
+      "timestamp": "2026-05-16T16:51:37.356851",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 9.2,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778950296.8709-gytr7q",
+      "timestamp": "2026-05-16T16:51:37.122741",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 33.0,
+      "speed_band": "30_50",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778949754.472084-ncotcq",
+      "timestamp": "2026-05-16T16:42:34.627977",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 29.8,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778949650.95922-f6x2mt",
+      "timestamp": "2026-05-16T16:40:51.035460",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 19.5,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778949497.303212-s7rl1a",
+      "timestamp": "2026-05-16T16:38:17.457662",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 12.4,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778949058.132164-enlx8i",
+      "timestamp": "2026-05-16T16:30:58.210773",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 53.9,
+      "speed_band": "50_70",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778949001.214929-d2uj3l",
+      "timestamp": "2026-05-16T16:30:01.291953",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 20.6,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778948971.746582-9u3d0n",
+      "timestamp": "2026-05-16T16:29:31.826839",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 5.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778948861.643768-v2ilua",
+      "timestamp": "2026-05-16T16:27:41.816559",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 16.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778948775.458146-hshdmd",
+      "timestamp": "2026-05-16T16:26:15.571169",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 99.8,
+      "speed_band": "over_70",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778948758.736126-v89lv2",
+      "timestamp": "2026-05-16T16:25:58.812577",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 9.7,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778948741.522998-eeu0be",
+      "timestamp": "2026-05-16T16:25:41.559356",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 16.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778948684.587909-xmwcnm",
+      "timestamp": "2026-05-16T16:24:44.700918",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 15.8,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778948655.471006-p1nwvk",
+      "timestamp": "2026-05-16T16:24:15.548187",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 11.8,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778948620.087571-xddiw5",
+      "timestamp": "2026-05-16T16:23:40.087571",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 14.7,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778948618.14353-wyydeo",
+      "timestamp": "2026-05-16T16:23:38.143530",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 16.9,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778948503.506183-xfc8sg",
+      "timestamp": "2026-05-16T16:21:43.686756",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 8.5,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778948390.16656-y5nlex",
+      "timestamp": "2026-05-16T16:19:50.206149",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 7.7,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778948272.006874-nel7bz",
+      "timestamp": "2026-05-16T16:17:52.006874",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 7.9,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778948269.139102-midix1",
+      "timestamp": "2026-05-16T16:17:49.214451",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 30.4,
+      "speed_band": "30_50",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778948264.94262-lr1jaw",
+      "timestamp": "2026-05-16T16:17:44.942620",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 6.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778948228.557533-2ur16a",
+      "timestamp": "2026-05-16T16:17:08.631784",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 11.1,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778948051.276539-d73u5l",
+      "timestamp": "2026-05-16T16:14:11.394256",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 13.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778947908.597812-egigk8",
+      "timestamp": "2026-05-16T16:11:48.639474",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 17.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778947758.912927-3za7nm",
+      "timestamp": "2026-05-16T16:09:19.035586",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 7.4,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778947750.698193-wrx98s",
+      "timestamp": "2026-05-16T16:09:10.736194",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 7.4,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778947714.875493-t4oagd",
+      "timestamp": "2026-05-16T16:08:34.953040",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 12.5,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778947712.146366-opur7j",
+      "timestamp": "2026-05-16T16:08:33.082768",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 6.2,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778947658.0882-i4agzs",
+      "timestamp": "2026-05-16T16:07:38.165506",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 121.1,
+      "speed_band": "over_70",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778947582.696641-tbpvix",
+      "timestamp": "2026-05-16T16:06:22.814053",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 7.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778947569.459485-mfxby0",
+      "timestamp": "2026-05-16T16:06:09.573981",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 7.5,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778947545.339773-7jdibo",
+      "timestamp": "2026-05-16T16:05:45.423358",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 13.1,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778947327.136169-448a43",
+      "timestamp": "2026-05-16T16:02:07.212627",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 7.4,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778947326.229921-vxef5v",
+      "timestamp": "2026-05-16T16:02:06.344886",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 6.8,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778947290.267314-j318fe",
+      "timestamp": "2026-05-16T16:01:30.422585",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 14.7,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778947272.347389-t0n0v4",
+      "timestamp": "2026-05-16T16:01:12.423366",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 11.7,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778947113.824299-hgjf11",
+      "timestamp": "2026-05-16T15:58:33.824299",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 7.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778947107.894387-s7vdd7",
+      "timestamp": "2026-05-16T15:58:27.969942",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 5.7,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778947074.638409-qlx8qc",
+      "timestamp": "2026-05-16T15:57:54.677025",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 7.1,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778946982.686442-v9zx71",
+      "timestamp": "2026-05-16T15:56:22.764522",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 10.5,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778946749.742753-lf9zld",
+      "timestamp": "2026-05-16T15:52:29.742753",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 6.9,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778946348.108974-o62svt",
+      "timestamp": "2026-05-16T15:45:48.265405",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 28.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778946228.764006-rvrdl0",
+      "timestamp": "2026-05-16T15:43:48.790485",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 12.9,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778946164.602185-v91ntg",
+      "timestamp": "2026-05-16T15:42:44.680616",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 5.5,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778946116.238887-26ms72",
+      "timestamp": "2026-05-16T15:41:56.318431",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 6.8,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778946024.826432-1iivxl",
+      "timestamp": "2026-05-16T15:40:24.904160",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 6.5,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778945933.032081-ok30sc",
+      "timestamp": "2026-05-16T15:38:53.148471",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 16.1,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778945718.756119-yqbuoq",
+      "timestamp": "2026-05-16T15:35:18.876285",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 9.2,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778945660.424567-zrtkbf",
+      "timestamp": "2026-05-16T15:34:20.499780",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 10.1,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778945655.012485-xmvkze",
+      "timestamp": "2026-05-16T15:34:15.090727",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 5.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778945618.691898-dfhox7",
+      "timestamp": "2026-05-16T15:33:38.964032",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 5.9,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778945075.747917-ftf4tg",
+      "timestamp": "2026-05-16T15:24:35.822147",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 21.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778944835.679834-n4ttoc",
+      "timestamp": "2026-05-16T15:20:35.757037",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 5.9,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778944812.142207-rird0d",
+      "timestamp": "2026-05-16T15:20:12.220558",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 5.7,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778944731.097697-k479t8",
+      "timestamp": "2026-05-16T15:18:51.139261",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 9.6,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778944615.367394-52lwas",
+      "timestamp": "2026-05-16T15:16:55.406070",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 16.6,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778944612.732377-iogo3k",
+      "timestamp": "2026-05-16T15:16:52.774246",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 5.1,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778944360.683264-2gz4v6",
+      "timestamp": "2026-05-16T15:12:40.683264",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 13.9,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778944348.889211-kfst8w",
+      "timestamp": "2026-05-16T15:12:29.091845",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 8.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778944316.949431-ms6zy5",
+      "timestamp": "2026-05-16T15:11:56.949431",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 10.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778944273.649609-gjxo8c",
+      "timestamp": "2026-05-16T15:11:13.755994",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 60.3,
+      "speed_band": "50_70",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778944104.568041-8t6ts7",
+      "timestamp": "2026-05-16T15:08:24.884014",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 17.5,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778943956.031603-8xluel",
+      "timestamp": "2026-05-16T15:05:56.105099",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 9.2,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778943836.228868-d404uw",
+      "timestamp": "2026-05-16T15:03:58.247856",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 30.3,
+      "speed_band": "30_50",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778943754.920728-1ay68c",
+      "timestamp": "2026-05-16T15:02:35.066134",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 5.1,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778943724.146124-ufutoe",
+      "timestamp": "2026-05-16T15:02:04.212372",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 13.7,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778943723.372138-zyperh",
+      "timestamp": "2026-05-16T15:02:03.412392",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 7.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778943706.797406-bk2eju",
+      "timestamp": "2026-05-16T15:01:46.887369",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 6.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778943686.745305-dxhjzz",
+      "timestamp": "2026-05-16T15:01:26.821644",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 11.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778943684.226373-fb7b4c",
+      "timestamp": "2026-05-16T15:01:24.304236",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 13.2,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778943593.351552-wae1eu",
+      "timestamp": "2026-05-16T14:59:53.430249",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 12.8,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778943566.53874-pjugu1",
+      "timestamp": "2026-05-16T14:59:26.619728",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 16.7,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778943553.943203-8x1zvy",
+      "timestamp": "2026-05-16T14:59:14.024471",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 6.7,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778943509.259637-i8y3r0",
+      "timestamp": "2026-05-16T14:58:29.366564",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 8.1,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778943348.888213-8ssghf",
+      "timestamp": "2026-05-16T14:55:48.967089",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 7.6,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778943293.539138-4i9wkm",
+      "timestamp": "2026-05-16T14:54:54.488907",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 8.8,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778943271.93982-ccyane",
+      "timestamp": "2026-05-16T14:54:32.002220",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 11.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778943023.533279-yawesg",
+      "timestamp": "2026-05-16T14:50:23.572752",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 11.7,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778942953.970087-rhcqw5",
+      "timestamp": "2026-05-16T14:49:14.015795",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 21.7,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778942896.912294-5rmjv3",
+      "timestamp": "2026-05-16T14:48:16.935670",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 7.6,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778942875.442871-scsscw",
+      "timestamp": "2026-05-16T14:47:55.716801",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 7.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778942846.885091-462ge8",
+      "timestamp": "2026-05-16T14:47:26.975349",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 8.8,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778942764.344535-gg8zz4",
+      "timestamp": "2026-05-16T14:46:04.419104",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 13.1,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778942690.610945-id5ooe",
+      "timestamp": "2026-05-16T14:44:50.772405",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 9.1,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778942616.351587-lwotgq",
+      "timestamp": "2026-05-16T14:43:36.432539",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 5.9,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778942609.559984-506ppq",
+      "timestamp": "2026-05-16T14:43:29.653361",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 7.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778942546.285903-rhryvc",
+      "timestamp": "2026-05-16T14:42:26.362897",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 7.6,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778942524.408452-8hkopl",
+      "timestamp": "2026-05-16T14:42:04.413006",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 20.5,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778942513.635222-vi005z",
+      "timestamp": "2026-05-16T14:41:53.949268",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 9.2,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778942372.014364-fo7sn9",
+      "timestamp": "2026-05-16T14:39:32.133881",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 15.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778942326.774536-ju4fiy",
+      "timestamp": "2026-05-16T14:38:46.813305",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 7.4,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778942277.885244-wcfyuu",
+      "timestamp": "2026-05-16T14:37:57.963110",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 9.2,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778942248.788721-krtp03",
+      "timestamp": "2026-05-16T14:37:28.788721",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 11.2,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778942173.690906-0rbc1p",
+      "timestamp": "2026-05-16T14:36:13.769151",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 22.8,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778942066.038219-g8acj1",
+      "timestamp": "2026-05-16T14:34:26.133757",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 9.6,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778942055.22362-04dd0r",
+      "timestamp": "2026-05-16T14:34:15.302051",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 63.5,
+      "speed_band": "50_70",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778942049.984525-7t8lct",
+      "timestamp": "2026-05-16T14:34:09.984525",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 6.9,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778942049.864751-eb92pj",
+      "timestamp": "2026-05-16T14:34:09.947793",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 8.7,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778942047.876934-sn6fa0",
+      "timestamp": "2026-05-16T14:34:07.958175",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 6.5,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778941943.041029-4k5etj",
+      "timestamp": "2026-05-16T14:32:23.080003",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 8.8,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778941806.01577-dtrdov",
+      "timestamp": "2026-05-16T14:30:06.301457",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 7.4,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778941795.535565-2f9avo",
+      "timestamp": "2026-05-16T14:29:55.691160",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 9.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778941754.533612-705t3o",
+      "timestamp": "2026-05-16T14:29:14.709488",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 34.0,
+      "speed_band": "30_50",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778941738.408387-g9q88v",
+      "timestamp": "2026-05-16T14:28:58.503590",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 5.7,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778941582.033845-99yuge",
+      "timestamp": "2026-05-16T14:26:22.152624",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 6.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778941581.705503-mhqfeq",
+      "timestamp": "2026-05-16T14:26:21.835663",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 6.7,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778941548.289158-0e3tnr",
+      "timestamp": "2026-05-16T14:25:48.410344",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 8.2,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778941536.441785-zna64y",
+      "timestamp": "2026-05-16T14:25:36.482911",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 7.8,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778941528.619165-109gzl",
+      "timestamp": "2026-05-16T14:25:28.817340",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 9.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778941463.955165-uxulxa",
+      "timestamp": "2026-05-16T14:24:23.955165",
+      "type": "motorcycle",
+      "direction": "outbound",
+      "speed_kmh": 11.8,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778941448.159212-arlpke",
+      "timestamp": "2026-05-16T14:24:08.239889",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 5.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778941389.750508-8nzxeu",
+      "timestamp": "2026-05-16T14:23:09.893993",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 7.9,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778941388.456989-yoxfby",
+      "timestamp": "2026-05-16T14:23:08.518623",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 8.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778941378.80238-9i8dxc",
+      "timestamp": "2026-05-16T14:22:58.897023",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 58.8,
+      "speed_band": "50_70",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778941322.682458-etxuua",
+      "timestamp": "2026-05-16T14:22:02.782984",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 20.9,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778941297.432802-jzawme",
+      "timestamp": "2026-05-16T14:21:37.553811",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 21.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778941176.750482-mttbvc",
+      "timestamp": "2026-05-16T14:19:36.849230",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 14.5,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778941144.157644-bmcxw4",
+      "timestamp": "2026-05-16T14:19:04.157644",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 5.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778941060.746208-h4vtvs",
+      "timestamp": "2026-05-16T14:17:40.824174",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 14.1,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778941001.143958-fnmsoh",
+      "timestamp": "2026-05-16T14:16:41.288628",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 16.2,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778940937.876756-xnqzcl",
+      "timestamp": "2026-05-16T14:15:37.876756",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 5.4,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778940900.30535-v28i88",
+      "timestamp": "2026-05-16T14:15:00.359081",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 8.4,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778940876.187235-hxqnhy",
+      "timestamp": "2026-05-16T14:14:36.278791",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 5.4,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778940829.428617-gflabf",
+      "timestamp": "2026-05-16T14:13:49.547813",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 11.2,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778940797.411108-4wn7x1",
+      "timestamp": "2026-05-16T14:13:17.489649",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 15.9,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778940706.300532-baghkn",
+      "timestamp": "2026-05-16T14:11:46.359147",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": null,
+      "speed_band": "unknown",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778940657.771827-vsdllf",
+      "timestamp": "2026-05-16T14:10:57.785753",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 27.6,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778940652.234553-2d7qem",
+      "timestamp": "2026-05-16T14:10:52.355627",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 8.7,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778940640.686641-ei80pr",
+      "timestamp": "2026-05-16T14:10:40.767424",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 11.5,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778940640.486696-0zfcqd",
+      "timestamp": "2026-05-16T14:10:40.608689",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 7.1,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778940608.256584-sxdvnz",
+      "timestamp": "2026-05-16T14:10:08.405601",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 8.4,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778940431.163382-69oucv",
+      "timestamp": "2026-05-16T14:07:11.201284",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 18.1,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778940420.236259-s0m4vu",
+      "timestamp": "2026-05-16T14:07:00.359093",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 9.7,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778940402.075988-fxwhih",
+      "timestamp": "2026-05-16T14:06:42.242417",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 17.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778940401.490837-tu7ixj",
+      "timestamp": "2026-05-16T14:06:41.653266",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 5.2,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778940399.568416-29wfju",
+      "timestamp": "2026-05-16T14:06:39.610220",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 6.6,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778940335.816622-9r2myg",
+      "timestamp": "2026-05-16T14:05:35.816622",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 7.6,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778940270.825761-bw2se0",
+      "timestamp": "2026-05-16T14:04:31.562175",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 10.8,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778940255.262893-oe2237",
+      "timestamp": "2026-05-16T14:04:15.421862",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 26.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778940217.535837-z9r7si",
+      "timestamp": "2026-05-16T14:03:37.613895",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 5.6,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778940199.233076-o83b7f",
+      "timestamp": "2026-05-16T14:03:19.272387",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 11.5,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778940030.085784-gq0ee9",
+      "timestamp": "2026-05-16T14:00:30.140665",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 6.2,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778939968.243243-kvb0po",
+      "timestamp": "2026-05-16T13:59:28.325373",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 30.2,
+      "speed_band": "30_50",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778939846.691259-2w2342",
+      "timestamp": "2026-05-16T13:57:26.889734",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 13.4,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778939634.955731-a6sfdv",
+      "timestamp": "2026-05-16T13:53:55.035983",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 9.9,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778939614.076168-yxhm0g",
+      "timestamp": "2026-05-16T13:53:34.156290",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 10.1,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778939525.044221-n6aq0h",
+      "timestamp": "2026-05-16T13:52:05.204871",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 12.1,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778939496.085967-w6pegy",
+      "timestamp": "2026-05-16T13:51:36.164175",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 5.9,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778939403.753976-gjt8bc",
+      "timestamp": "2026-05-16T13:50:03.834845",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 5.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778939382.861664-rnpo7k",
+      "timestamp": "2026-05-16T13:49:43.000883",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 6.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778939039.280836-9i4jzs",
+      "timestamp": "2026-05-16T13:43:59.362650",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 20.8,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778939000.615726-97f3xm",
+      "timestamp": "2026-05-16T13:43:20.763103",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 5.6,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778938985.203304-oac6sk",
+      "timestamp": "2026-05-16T13:43:05.483982",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 13.4,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778938888.267079-tu7l6o",
+      "timestamp": "2026-05-16T13:41:28.267079",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 20.1,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778938880.934969-iqv94w",
+      "timestamp": "2026-05-16T13:41:21.013489",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 7.2,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778938813.88015-f1jpjo",
+      "timestamp": "2026-05-16T13:40:13.964428",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 17.5,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778938765.365032-hztxb2",
+      "timestamp": "2026-05-16T13:39:25.487121",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 22.7,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778938747.01235-0vlx8i",
+      "timestamp": "2026-05-16T13:39:07.086102",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 6.4,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778938709.885355-3fnh8j",
+      "timestamp": "2026-05-16T13:38:30.033669",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 11.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778938676.290163-7gizxb",
+      "timestamp": "2026-05-16T13:37:56.466403",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 5.7,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778938673.026945-djvbxj",
+      "timestamp": "2026-05-16T13:37:53.147797",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 7.1,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778938587.040642-9ac6jr",
+      "timestamp": "2026-05-16T13:36:27.194730",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 12.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778938512.07117-3x8e61",
+      "timestamp": "2026-05-16T13:35:12.150585",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 16.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778938390.348677-k4bhda",
+      "timestamp": "2026-05-16T13:33:10.474498",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 9.4,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778938378.93938-qfa109",
+      "timestamp": "2026-05-16T13:32:59.017193",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 5.4,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778938193.456155-b1p5vk",
+      "timestamp": "2026-05-16T13:29:53.577132",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 5.4,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778938186.353037-pj4vdf",
+      "timestamp": "2026-05-16T13:29:46.353037",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 14.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778938130.565067-6oddf6",
+      "timestamp": "2026-05-16T13:28:50.603599",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 12.2,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778937993.610334-eofbvj",
+      "timestamp": "2026-05-16T13:26:33.689241",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 7.7,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778937982.540534-jdv5bo",
+      "timestamp": "2026-05-16T13:26:22.540534",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 28.7,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778937982.278542-ovwmst",
+      "timestamp": "2026-05-16T13:26:22.359615",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 9.5,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778937951.231434-gxf2jx",
+      "timestamp": "2026-05-16T13:25:51.241679",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 19.7,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778937836.474007-59kllw",
+      "timestamp": "2026-05-16T13:23:56.556406",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 7.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778937762.499504-flyois",
+      "timestamp": "2026-05-16T13:22:42.618398",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 8.5,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778937757.328616-snkbuk",
+      "timestamp": "2026-05-16T13:22:38.150671",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 11.8,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778937753.674083-mr3vf7",
+      "timestamp": "2026-05-16T13:22:33.756209",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 18.2,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778937751.641366-nrwy13",
+      "timestamp": "2026-05-16T13:22:31.680519",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 9.4,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778937751.47991-ytmaiw",
+      "timestamp": "2026-05-16T13:22:31.561512",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 7.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778937731.271237-24fj5e",
+      "timestamp": "2026-05-16T13:22:13.671427",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 8.7,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778937709.976197-o4wamu",
+      "timestamp": "2026-05-16T13:21:50.106833",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 16.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778937672.749471-mnvhk4",
+      "timestamp": "2026-05-16T13:21:12.830715",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 8.2,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778937667.860127-fhh8th",
+      "timestamp": "2026-05-16T13:21:08.017270",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 5.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778937665.605944-86sxyy",
+      "timestamp": "2026-05-16T13:21:05.669083",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 5.2,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778937653.454212-gqxi4c",
+      "timestamp": "2026-05-16T13:20:53.567269",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 5.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778937652.420801-q60riu",
+      "timestamp": "2026-05-16T13:20:52.541370",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 11.1,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778937650.087269-cqct1k",
+      "timestamp": "2026-05-16T13:20:50.164496",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 14.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778937637.481095-6ihorc",
+      "timestamp": "2026-05-16T13:20:37.679329",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 8.5,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778937615.619859-sylu1o",
+      "timestamp": "2026-05-16T13:20:15.761916",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 6.7,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778937595.592185-zg5vdw",
+      "timestamp": "2026-05-16T13:19:55.715567",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 5.9,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778937532.536559-81ntas",
+      "timestamp": "2026-05-16T13:18:52.820459",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 7.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778937530.075291-2de94j",
+      "timestamp": "2026-05-16T13:18:50.153483",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 6.7,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778937524.671206-1mxgl5",
+      "timestamp": "2026-05-16T13:18:44.748999",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 14.8,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778937519.737124-2999xn",
+      "timestamp": "2026-05-16T13:18:39.820107",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 8.4,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778937519.737124-6kvk3x",
+      "timestamp": "2026-05-16T13:18:39.820107",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 7.1,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778937513.161847-9tuvef",
+      "timestamp": "2026-05-16T13:18:34.185448",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 6.5,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778937494.629467-9smf9y",
+      "timestamp": "2026-05-16T13:18:14.726146",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 21.7,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778937472.894971-uy72n7",
+      "timestamp": "2026-05-16T13:17:53.296779",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 5.9,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778937461.014305-4uz9do",
+      "timestamp": "2026-05-16T13:17:41.171724",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 5.8,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778937454.241627-v6upu6",
+      "timestamp": "2026-05-16T13:17:34.277161",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 36.3,
+      "speed_band": "30_50",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778937453.122466-a42brf",
+      "timestamp": "2026-05-16T13:17:33.232021",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 13.6,
+      "speed_band": "over_70",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778937449.603603-jayjko",
+      "timestamp": "2026-05-16T13:17:29.668858",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 6.8,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778937440.489927-6svm05",
+      "timestamp": "2026-05-16T13:17:20.571976",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 18.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778937440.291929-j6eu8h",
+      "timestamp": "2026-05-16T13:17:20.371129",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 20.1,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778937433.115702-do288u",
+      "timestamp": "2026-05-16T13:17:13.153296",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 6.7,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778937413.884177-46icbw",
+      "timestamp": "2026-05-16T13:16:54.085819",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 10.7,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778937388.693859-8re391",
+      "timestamp": "2026-05-16T13:16:28.775120",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": null,
+      "speed_band": "unknown",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778937375.420123-crkcf7",
+      "timestamp": "2026-05-16T13:16:15.463401",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 56.7,
+      "speed_band": "50_70",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778937318.09296-v6buer",
+      "timestamp": "2026-05-16T13:15:18.214632",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 5.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778937317.022507-3fce3a",
+      "timestamp": "2026-05-16T13:15:17.187461",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 6.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778937257.831938-yzguhf",
+      "timestamp": "2026-05-16T13:14:17.912044",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 21.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778937231.178084-ntaefm",
+      "timestamp": "2026-05-16T13:13:51.178084",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 6.9,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778937214.39383-k111z2",
+      "timestamp": "2026-05-16T13:13:34.449561",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 7.1,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778937189.640721-j4187i",
+      "timestamp": "2026-05-16T13:13:09.656974",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 11.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778937158.56379-mrgmgd",
+      "timestamp": "2026-05-16T13:12:38.603788",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 6.5,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778937118.700686-59mkv1",
+      "timestamp": "2026-05-16T13:11:58.951762",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 5.9,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778937112.574017-enc095",
+      "timestamp": "2026-05-16T13:11:52.681563",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 25.8,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778937109.674752-67ov76",
+      "timestamp": "2026-05-16T13:11:49.836200",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 6.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778937107.472871-mu197k",
+      "timestamp": "2026-05-16T13:11:47.671911",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 59.1,
+      "speed_band": "50_70",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778937103.772536-ao9k5s",
+      "timestamp": "2026-05-16T13:11:45.445988",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 15.1,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778937032.444859-mhb8jk",
+      "timestamp": "2026-05-16T13:10:32.602717",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 7.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778937011.069004-xy0w96",
+      "timestamp": "2026-05-16T13:10:11.126888",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 22.2,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778937010.950756-au4rti",
+      "timestamp": "2026-05-16T13:10:11.069004",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 56.9,
+      "speed_band": "50_70",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778937002.004409-rx9hps",
+      "timestamp": "2026-05-16T13:10:02.205399",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 6.6,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778936997.409711-xvlr7h",
+      "timestamp": "2026-05-16T13:09:57.488999",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 5.5,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778936989.40993-z70omm",
+      "timestamp": "2026-05-16T13:09:49.511999",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 22.7,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778936959.342906-y63791",
+      "timestamp": "2026-05-16T13:09:19.432663",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 7.8,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778936909.21233-7fwsb6",
+      "timestamp": "2026-05-16T13:08:29.452482",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 23.2,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778936856.742503-zmxdju",
+      "timestamp": "2026-05-16T13:07:36.822713",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 5.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778936577.960035-n6qd3g",
+      "timestamp": "2026-05-16T13:02:58.105317",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 9.6,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778936521.843915-3w9bsc",
+      "timestamp": "2026-05-16T13:02:01.901844",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 19.8,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778936412.249666-npjd4b",
+      "timestamp": "2026-05-16T13:00:12.405548",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 9.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778936169.306855-gr0g6y",
+      "timestamp": "2026-05-16T12:56:09.464635",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 13.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778936156.749456-xas401",
+      "timestamp": "2026-05-16T12:55:56.831381",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 5.2,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778936072.908659-7dt0ue",
+      "timestamp": "2026-05-16T12:54:33.019560",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 8.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778936071.505307-6vperl",
+      "timestamp": "2026-05-16T12:54:31.543011",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 9.6,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778935934.710099-4b1tgh",
+      "timestamp": "2026-05-16T12:52:14.763199",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 20.5,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778935902.664835-5zpohe",
+      "timestamp": "2026-05-16T12:51:42.699946",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 13.9,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778935632.647954-kzfhnu",
+      "timestamp": "2026-05-16T12:47:12.790990",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 29.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778935609.670215-e2ucg0",
+      "timestamp": "2026-05-16T12:46:49.751549",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 6.4,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778935453.727701-qc6c7j",
+      "timestamp": "2026-05-16T12:44:13.732967",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 7.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778935409.89397-ejtb2d",
+      "timestamp": "2026-05-16T12:43:30.014329",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 23.1,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778935390.413025-2k8jq0",
+      "timestamp": "2026-05-16T12:43:10.491436",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 7.7,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778935388.768796-oa0l9c",
+      "timestamp": "2026-05-16T12:43:08.812401",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 21.2,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778935363.958196-oants2",
+      "timestamp": "2026-05-16T12:42:43.989073",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 15.4,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778935329.883617-drzqha",
+      "timestamp": "2026-05-16T12:42:09.961300",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 17.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778935141.678904-axiqcf",
+      "timestamp": "2026-05-16T12:39:01.759878",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 9.8,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778935077.254476-rgv8bs",
+      "timestamp": "2026-05-16T12:37:57.480803",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 6.2,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778934879.478266-kj92gt",
+      "timestamp": "2026-05-16T12:34:39.557269",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 5.5,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778934762.35439-yoa0o4",
+      "timestamp": "2026-05-16T12:32:42.354390",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 8.7,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778934620.691199-3bi3ja",
+      "timestamp": "2026-05-16T12:30:20.770486",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 5.2,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778934539.097569-mbhiuo",
+      "timestamp": "2026-05-16T12:28:59.135957",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 11.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778934388.286829-qxggdc",
+      "timestamp": "2026-05-16T12:26:28.403336",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 17.8,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778934279.434403-5bubmm",
+      "timestamp": "2026-05-16T12:24:39.434403",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 8.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778934207.167216-nkl12n",
+      "timestamp": "2026-05-16T12:23:27.240813",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 9.1,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778934079.885707-nudr04",
+      "timestamp": "2026-05-16T12:21:19.965624",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 13.9,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778933821.287636-kk5752",
+      "timestamp": "2026-05-16T12:17:01.407588",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 8.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778933779.343972-7t770s",
+      "timestamp": "2026-05-16T12:16:19.548627",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 5.1,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778933775.806859-rq1ktk",
+      "timestamp": "2026-05-16T12:16:15.811457",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 21.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778933708.198468-bxstm2",
+      "timestamp": "2026-05-16T12:15:08.298074",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 18.5,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778933496.669825-h4gy6f",
+      "timestamp": "2026-05-16T12:11:36.750114",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 7.9,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778933452.364725-bzxnkw",
+      "timestamp": "2026-05-16T12:10:52.486306",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 18.8,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778933405.062443-q0yts8",
+      "timestamp": "2026-05-16T12:10:05.340128",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 8.8,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778933401.522011-bop4b5",
+      "timestamp": "2026-05-16T12:10:01.649074",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 18.8,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778933234.268469-v2nk9p",
+      "timestamp": "2026-05-16T12:07:14.347731",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 11.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778933188.389946-wq16gs",
+      "timestamp": "2026-05-16T12:06:28.389946",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 18.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778933136.735477-89bnzw",
+      "timestamp": "2026-05-16T12:05:36.894634",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 8.9,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778933115.63012-2ybu0t",
+      "timestamp": "2026-05-16T12:05:15.672711",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 11.4,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778933078.686385-q83pry",
+      "timestamp": "2026-05-16T12:04:38.778047",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 15.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778933025.612287-x0szx8",
+      "timestamp": "2026-05-16T12:03:45.612287",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 8.1,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778932835.940626-rhm6zm",
+      "timestamp": "2026-05-16T12:00:36.097850",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 12.2,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778932819.606567-z7uu2t",
+      "timestamp": "2026-05-16T12:00:19.685499",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 5.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778932732.826446-6z0vuq",
+      "timestamp": "2026-05-16T11:58:52.946658",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 24.2,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778932655.699847-luv0o8",
+      "timestamp": "2026-05-16T11:57:35.740113",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 10.5,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778932551.562097-m0uuce",
+      "timestamp": "2026-05-16T11:55:51.764771",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 16.6,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778932467.564218-oc7qnz",
+      "timestamp": "2026-05-16T11:54:27.603838",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 14.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778932391.706817-a053g4",
+      "timestamp": "2026-05-16T11:53:11.832229",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 42.4,
+      "speed_band": "30_50",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778932359.824232-kahfnb",
+      "timestamp": "2026-05-16T11:52:39.903446",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 12.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778932345.229987-dtomhw",
+      "timestamp": "2026-05-16T11:52:25.270076",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 22.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778932257.404803-a6idem",
+      "timestamp": "2026-05-16T11:50:57.419632",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 9.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778932251.423098-cr5lls",
+      "timestamp": "2026-05-16T11:50:51.457470",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 14.7,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778932208.745111-2s1u31",
+      "timestamp": "2026-05-16T11:50:08.842824",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 7.9,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778932166.085595-pfn6y4",
+      "timestamp": "2026-05-16T11:49:26.204892",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 14.1,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778932136.485075-wij2x9",
+      "timestamp": "2026-05-16T11:48:56.605260",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 13.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778932105.446675-i2k8bm",
+      "timestamp": "2026-05-16T11:48:25.514181",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 27.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778931692.402183-fln5zu",
+      "timestamp": "2026-05-16T11:41:32.434006",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 5.1,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778931675.756332-k130o2",
+      "timestamp": "2026-05-16T11:41:15.756332",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 7.5,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778931657.821879-60m8gp",
+      "timestamp": "2026-05-16T11:40:57.939690",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 11.2,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778931640.047384-6vt8lx",
+      "timestamp": "2026-05-16T11:40:40.167969",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 9.5,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778931635.068726-v1vf3f",
+      "timestamp": "2026-05-16T11:40:35.188719",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 9.1,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778931634.667571-nk5528",
+      "timestamp": "2026-05-16T11:40:34.788850",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 5.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778931601.575991-zmotj0",
+      "timestamp": "2026-05-16T11:40:01.698517",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 22.1,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778931320.008143-ga4f55",
+      "timestamp": "2026-05-16T11:35:20.012877",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 22.9,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778931272.753793-ntrk7m",
+      "timestamp": "2026-05-16T11:34:32.834342",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 43.2,
+      "speed_band": "30_50",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778931158.361994-35f7e3",
+      "timestamp": "2026-05-16T11:32:38.481403",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 15.5,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778931155.324494-2go5h1",
+      "timestamp": "2026-05-16T11:32:35.364504",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 10.8,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778931101.189728-qjjedd",
+      "timestamp": "2026-05-16T11:31:41.271559",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 10.5,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778931002.408738-bilh2l",
+      "timestamp": "2026-05-16T11:30:02.649193",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 13.6,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778930842.014234-xwzx6b",
+      "timestamp": "2026-05-16T11:27:22.092176",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 13.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778930823.236392-xk3c99",
+      "timestamp": "2026-05-16T11:27:03.276525",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 6.4,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778930773.821392-8zg6tw",
+      "timestamp": "2026-05-16T11:26:13.900495",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 15.2,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778930718.539453-fj8n3f",
+      "timestamp": "2026-05-16T11:25:18.660168",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 5.5,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778930681.27702-15nrps",
+      "timestamp": "2026-05-16T11:24:41.355305",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 7.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778930660.302163-0k61bt",
+      "timestamp": "2026-05-16T11:24:20.414167",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 7.4,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778930651.561605-bqo78z",
+      "timestamp": "2026-05-16T11:24:11.680106",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 30.1,
+      "speed_band": "30_50",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778930563.560905-0a33dw",
+      "timestamp": "2026-05-16T11:22:43.681282",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 7.2,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778930558.11243-ayvkwn",
+      "timestamp": "2026-05-16T11:22:38.257558",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 5.2,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778930551.373201-r3haux",
+      "timestamp": "2026-05-16T11:22:31.413971",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 6.8,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778930547.918079-sdqq8b",
+      "timestamp": "2026-05-16T11:22:27.918079",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 7.9,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778930516.378924-23qjg2",
+      "timestamp": "2026-05-16T11:21:56.616203",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 21.9,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778930511.269414-r6qb2r",
+      "timestamp": "2026-05-16T11:21:51.326327",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 9.6,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778930506.993006-2md2jz",
+      "timestamp": "2026-05-16T11:21:47.071910",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 36.3,
+      "speed_band": "30_50",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778930483.441828-288ac3",
+      "timestamp": "2026-05-16T11:21:23.480976",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 15.8,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778930417.134737-4y5giy",
+      "timestamp": "2026-05-16T11:20:17.211255",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 9.7,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778930413.369381-4wmjpk",
+      "timestamp": "2026-05-16T11:20:13.369381",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 8.2,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778930408.943684-vw1zwn",
+      "timestamp": "2026-05-16T11:20:09.023959",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 7.8,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778930220.802487-qekx3d",
+      "timestamp": "2026-05-16T11:17:00.882727",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 6.8,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778930157.474339-19z7u2",
+      "timestamp": "2026-05-16T11:15:57.478890",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 9.5,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778930054.884441-pfqn44",
+      "timestamp": "2026-05-16T11:14:15.000974",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 7.6,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778930045.877816-0xky0v",
+      "timestamp": "2026-05-16T11:14:05.877816",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 8.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778930042.489537-fqvcpq",
+      "timestamp": "2026-05-16T11:14:02.570105",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 10.6,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778930024.199057-w7rti6",
+      "timestamp": "2026-05-16T11:13:44.237472",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 7.4,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778930018.233094-f6aks9",
+      "timestamp": "2026-05-16T11:13:38.273554",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 7.4,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778929939.001616-1nn8qj",
+      "timestamp": "2026-05-16T11:12:19.006236",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 17.1,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778929927.090814-yagj0h",
+      "timestamp": "2026-05-16T11:12:07.230642",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 31.8,
+      "speed_band": "30_50",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778929889.696706-ahwnb7",
+      "timestamp": "2026-05-16T11:11:29.896807",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 35.0,
+      "speed_band": "30_50",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778929851.89311-2iaqn9",
+      "timestamp": "2026-05-16T11:10:51.972496",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 10.4,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778929799.958696-ps8ow2",
+      "timestamp": "2026-05-16T11:10:00.079639",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 22.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778929719.730251-q1x8oy",
+      "timestamp": "2026-05-16T11:08:39.771580",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 6.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778929716.375587-x5pfjg",
+      "timestamp": "2026-05-16T11:08:36.683242",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 25.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778929645.204624-rc32rq",
+      "timestamp": "2026-05-16T11:07:26.253526",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 12.8,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778929605.52617-6kwvqj",
+      "timestamp": "2026-05-16T11:06:48.134437",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 15.2,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778929570.741281-fw7l82",
+      "timestamp": "2026-05-16T11:06:10.819979",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 5.2,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778929551.684306-geoqq3",
+      "timestamp": "2026-05-16T11:05:51.804904",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 20.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778929550.575231-ne28lr",
+      "timestamp": "2026-05-16T11:05:50.735125",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 8.4,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778929505.230193-7k8myw",
+      "timestamp": "2026-05-16T11:05:05.269449",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 23.4,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778929499.274305-4ts28k",
+      "timestamp": "2026-05-16T11:05:00.731259",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 7.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778929439.683055-gpoade",
+      "timestamp": "2026-05-16T11:03:59.924760",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 5.8,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778929394.953418-nwgnxv",
+      "timestamp": "2026-05-16T11:03:15.074543",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 5.2,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778929388.293019-m5rszh",
+      "timestamp": "2026-05-16T11:03:08.374466",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 5.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778929324.886335-8cg3n3",
+      "timestamp": "2026-05-16T11:02:05.007797",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 7.8,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778929321.149009-sy1r0j",
+      "timestamp": "2026-05-16T11:02:01.225242",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 26.8,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778929302.936352-q9f17i",
+      "timestamp": "2026-05-16T11:01:43.096964",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 6.6,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778929300.608168-xxoxt3",
+      "timestamp": "2026-05-16T11:01:40.799906",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 15.6,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778929294.074586-83c3q2",
+      "timestamp": "2026-05-16T11:01:34.114774",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 13.4,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778929274.304646-sw8sx8",
+      "timestamp": "2026-05-16T11:01:14.423784",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 11.2,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778929212.137621-6wys4x",
+      "timestamp": "2026-05-16T11:00:12.191733",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 27.8,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778929172.80257-n0tavk",
+      "timestamp": "2026-05-16T10:59:32.883534",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 15.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778929086.829656-cb0q6s",
+      "timestamp": "2026-05-16T10:58:06.950464",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 5.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778929072.89056-qdjtl4",
+      "timestamp": "2026-05-16T10:57:52.970250",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 6.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778929026.661416-jq0i97",
+      "timestamp": "2026-05-16T10:57:06.805893",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 27.1,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778928876.088239-43g0tq",
+      "timestamp": "2026-05-16T10:54:36.207662",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 5.7,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778928798.40885-j5ied2",
+      "timestamp": "2026-05-16T10:53:21.635073",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 5.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778928761.953626-662uw4",
+      "timestamp": "2026-05-16T10:52:42.073909",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 30.8,
+      "speed_band": "30_50",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778928713.943943-awqolc",
+      "timestamp": "2026-05-16T10:51:54.024643",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 18.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778928711.493551-xt0qz9",
+      "timestamp": "2026-05-16T10:51:51.627485",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 5.8,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778928659.155145-v0jmxi",
+      "timestamp": "2026-05-16T10:50:59.236198",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 8.8,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778928621.488877-1fm768",
+      "timestamp": "2026-05-16T10:50:21.607525",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": null,
+      "speed_band": "unknown",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778928403.511711-cej8o9",
+      "timestamp": "2026-05-16T10:46:43.627918",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 7.9,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778928391.909439-ae310a",
+      "timestamp": "2026-05-16T10:46:32.304639",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 7.5,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778928382.819053-c6buah",
+      "timestamp": "2026-05-16T10:46:22.899832",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 12.5,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778928371.278842-8aci0n",
+      "timestamp": "2026-05-16T10:46:12.382453",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 6.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778928336.6211-gcazgp",
+      "timestamp": "2026-05-16T10:45:36.741779",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 6.1,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778928310.449929-wnpgpr",
+      "timestamp": "2026-05-16T10:45:10.639559",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 10.6,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778928281.211755-d1tiwv",
+      "timestamp": "2026-05-16T10:44:41.250931",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 9.4,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778928231.698529-cg1ch0",
+      "timestamp": "2026-05-16T10:43:51.833169",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 5.6,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778928199.823211-6z6m9n",
+      "timestamp": "2026-05-16T10:43:19.902091",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 10.6,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778928177.004652-w8gsvt",
+      "timestamp": "2026-05-16T10:42:57.162753",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 33.2,
+      "speed_band": "30_50",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778928130.559811-37sxup",
+      "timestamp": "2026-05-16T10:42:10.682654",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 9.6,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778928068.160905-0xel0v",
+      "timestamp": "2026-05-16T10:41:08.280790",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 10.8,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778928062.093508-e8okwn",
+      "timestamp": "2026-05-16T10:41:02.214976",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 7.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778928059.675219-3bc0rt",
+      "timestamp": "2026-05-16T10:40:59.754458",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 32.0,
+      "speed_band": "30_50",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778927888.012058-vzom4p",
+      "timestamp": "2026-05-16T10:38:08.091928",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 10.4,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778927850.569411-xofbfh",
+      "timestamp": "2026-05-16T10:37:30.781117",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 9.2,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778927835.738798-8merfv",
+      "timestamp": "2026-05-16T10:37:16.147044",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 20.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778927732.155551-cq2m49",
+      "timestamp": "2026-05-16T10:35:32.236062",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 13.4,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778927701.008285-hrif98",
+      "timestamp": "2026-05-16T10:35:01.170559",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 19.6,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778927674.624629-8th7j0",
+      "timestamp": "2026-05-16T10:34:34.785141",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 28.2,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778927659.864177-4u1qyr",
+      "timestamp": "2026-05-16T10:34:20.004350",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 22.8,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778927655.955878-jxzkus",
+      "timestamp": "2026-05-16T10:34:16.034929",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 11.5,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778927596.442957-rp6sbg",
+      "timestamp": "2026-05-16T10:33:16.557060",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 7.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778927594.904269-59774i",
+      "timestamp": "2026-05-16T10:33:14.946292",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 13.3,
+      "speed_band": "50_70",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778927594.080419-j785mo",
+      "timestamp": "2026-05-16T10:33:14.200792",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 13.6,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778927566.877728-11e477",
+      "timestamp": "2026-05-16T10:32:46.953300",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 5.8,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778927557.338283-ajx3fi",
+      "timestamp": "2026-05-16T10:32:37.498257",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": null,
+      "speed_band": "unknown",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778927519.337736-na8vqq",
+      "timestamp": "2026-05-16T10:31:59.517593",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 7.8,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778927453.003859-e4sew0",
+      "timestamp": "2026-05-16T10:30:53.081963",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 25.4,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778927435.993874-w6yxk6",
+      "timestamp": "2026-05-16T10:30:36.068673",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 7.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778927383.230489-gu0bso",
+      "timestamp": "2026-05-16T10:29:43.270369",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 11.1,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778927374.607971-hbeo1x",
+      "timestamp": "2026-05-16T10:29:34.686631",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 8.1,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778927370.967361-zog07w",
+      "timestamp": "2026-05-16T10:29:30.985415",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 14.2,
+      "speed_band": "over_70",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778927361.693051-8870n6",
+      "timestamp": "2026-05-16T10:29:21.954178",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 5.7,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778927339.911196-ae4zdh",
+      "timestamp": "2026-05-16T10:29:00.123711",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 7.1,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778927337.361132-o2pypu",
+      "timestamp": "2026-05-16T10:28:57.480289",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 41.2,
+      "speed_band": "30_50",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778927330.920226-25gpmp",
+      "timestamp": "2026-05-16T10:28:50.977230",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 10.8,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778927284.535407-1ueh9u",
+      "timestamp": "2026-05-16T10:28:04.655429",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 6.5,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778927256.425142-7qaicj",
+      "timestamp": "2026-05-16T10:27:36.425142",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 8.9,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778927169.839071-z2yev4",
+      "timestamp": "2026-05-16T10:26:09.877651",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 8.6,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778927126.939708-3xwl0k",
+      "timestamp": "2026-05-16T10:25:27.017647",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 6.9,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778927115.520551-8gm61u",
+      "timestamp": "2026-05-16T10:25:15.533578",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 5.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778927017.829643-oojq8s",
+      "timestamp": "2026-05-16T10:23:37.870206",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 5.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778926969.300412-79s3c5",
+      "timestamp": "2026-05-16T10:22:49.461701",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 8.2,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778926963.368102-sqpm74",
+      "timestamp": "2026-05-16T10:22:43.409825",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 5.6,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778926953.128336-6k1zcq",
+      "timestamp": "2026-05-16T10:22:33.170703",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 5.5,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778926946.776212-bh8ai8",
+      "timestamp": "2026-05-16T10:22:26.776212",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 5.8,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778926719.810727-j9l4sr",
+      "timestamp": "2026-05-16T10:18:39.810727",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 7.2,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778926712.94592-r0ftms",
+      "timestamp": "2026-05-16T10:18:32.967889",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 15.4,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778926688.60454-6kmgg2",
+      "timestamp": "2026-05-16T10:18:08.604540",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 14.1,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778926680.528591-wec9as",
+      "timestamp": "2026-05-16T10:18:00.636972",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 6.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778926677.958036-ecgpx8",
+      "timestamp": "2026-05-16T10:17:58.039525",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 6.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778926643.015716-gtnhnu",
+      "timestamp": "2026-05-16T10:17:23.135061",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 10.9,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778926556.813145-xzgyrh",
+      "timestamp": "2026-05-16T10:15:56.813145",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 10.2,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778926507.841578-m4s6fr",
+      "timestamp": "2026-05-16T10:15:07.962595",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 6.9,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778926490.243738-a2nn0g",
+      "timestamp": "2026-05-16T10:14:50.348352",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 5.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778926419.76007-rrct83",
+      "timestamp": "2026-05-16T10:13:39.881348",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 8.7,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778926399.627789-hnmes0",
+      "timestamp": "2026-05-16T10:13:19.706899",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 7.9,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778926136.470678-z49wuq",
+      "timestamp": "2026-05-16T10:08:56.548822",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 23.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778926095.738232-iescb8",
+      "timestamp": "2026-05-16T10:08:15.855686",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 30.6,
+      "speed_band": "30_50",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778925968.044864-yke4ly",
+      "timestamp": "2026-05-16T10:06:08.086191",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 9.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778925925.95152-y5cgv9",
+      "timestamp": "2026-05-16T10:05:26.032018",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 7.1,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778925887.180683-xzhjgm",
+      "timestamp": "2026-05-16T10:04:47.193191",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 8.1,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778925778.481498-wolbt6",
+      "timestamp": "2026-05-16T10:02:58.640468",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 14.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778925746.171634-zxhjaf",
+      "timestamp": "2026-05-16T10:02:26.211678",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 10.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778925709.038795-p9s068",
+      "timestamp": "2026-05-16T10:01:49.038795",
+      "type": "motorcycle",
+      "direction": "unknown",
+      "speed_kmh": 18.6,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778925296.060539-1jrta9",
+      "timestamp": "2026-05-16T09:54:56.166594",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 7.8,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778925288.011049-jqytuc",
+      "timestamp": "2026-05-16T09:54:48.155530",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 5.1,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778925253.40877-kclmrg",
+      "timestamp": "2026-05-16T09:54:13.489727",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 8.8,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778925181.886898-4j2e2f",
+      "timestamp": "2026-05-16T09:53:02.084861",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 7.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778925131.262074-wt7hns",
+      "timestamp": "2026-05-16T09:52:11.386401",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 5.4,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778924984.375081-pruh0n",
+      "timestamp": "2026-05-16T09:49:44.495217",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 6.6,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778924933.357926-f9l9lx",
+      "timestamp": "2026-05-16T09:48:53.426019",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 7.9,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778924894.696385-kke0z0",
+      "timestamp": "2026-05-16T09:48:14.820153",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 7.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778924870.204569-45jhak",
+      "timestamp": "2026-05-16T09:47:50.284085",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 5.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778924795.188981-wk3q94",
+      "timestamp": "2026-05-16T09:46:35.370567",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 7.9,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778924681.630769-yno7dr",
+      "timestamp": "2026-05-16T09:44:41.768469",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 5.1,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778924657.685666-i5ibrx",
+      "timestamp": "2026-05-16T09:44:17.807923",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 9.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778924578.832353-aqq7oe",
+      "timestamp": "2026-05-16T09:42:58.912230",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 8.9,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778924573.75768-9m1xq8",
+      "timestamp": "2026-05-16T09:42:54.000825",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 5.4,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778924530.641596-n9o9ut",
+      "timestamp": "2026-05-16T09:42:10.641596",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 5.1,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778924481.920173-0ngwkw",
+      "timestamp": "2026-05-16T09:41:22.058470",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 8.8,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778924450.373967-qz28eb",
+      "timestamp": "2026-05-16T09:40:50.373967",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 5.8,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778924447.690534-34ca5b",
+      "timestamp": "2026-05-16T09:40:47.771592",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 7.5,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778924392.106892-z5r4fh",
+      "timestamp": "2026-05-16T09:39:52.299876",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 9.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778924377.236204-fqchvu",
+      "timestamp": "2026-05-16T09:39:37.957489",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 28.1,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778924236.361291-gmanf9",
+      "timestamp": "2026-05-16T09:37:16.361291",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 61.6,
+      "speed_band": "50_70",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778924218.03187-l5w0bg",
+      "timestamp": "2026-05-16T09:36:59.339335",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 11.1,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778924116.301143-5utsp9",
+      "timestamp": "2026-05-16T09:35:16.301143",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 11.4,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778924055.891335-f3ya3c",
+      "timestamp": "2026-05-16T09:34:16.093613",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 28.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778924045.27728-y1dj68",
+      "timestamp": "2026-05-16T09:34:05.466201",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 31.3,
+      "speed_band": "30_50",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778924039.009483-lukrmy",
+      "timestamp": "2026-05-16T09:33:59.169816",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 31.5,
+      "speed_band": "30_50",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778923906.434707-27r78f",
+      "timestamp": "2026-05-16T09:31:46.552897",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 22.6,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778923846.201196-7utteg",
+      "timestamp": "2026-05-16T09:30:46.344198",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 6.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778923698.294209-ixw7x0",
+      "timestamp": "2026-05-16T09:28:18.294209",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 5.5,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778923682.206789-3mt8mr",
+      "timestamp": "2026-05-16T09:28:02.829982",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 6.1,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778923680.295287-r6bw5b",
+      "timestamp": "2026-05-16T09:28:00.377115",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 6.6,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778923668.959226-8dz5g5",
+      "timestamp": "2026-05-16T09:27:49.083766",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 13.2,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778923583.02085-31h6m4",
+      "timestamp": "2026-05-16T09:26:23.626708",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 47.9,
+      "speed_band": "30_50",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778923579.0867-xvff3e",
+      "timestamp": "2026-05-16T09:26:19.281168",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 5.6,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778923557.080575-t0wycp",
+      "timestamp": "2026-05-16T09:25:57.284255",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 9.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778923486.938168-g71tnn",
+      "timestamp": "2026-05-16T09:24:47.001052",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 5.5,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778923394.485867-61btf4",
+      "timestamp": "2026-05-16T09:23:14.563801",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 10.8,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778923374.827613-za5aqt",
+      "timestamp": "2026-05-16T09:22:55.031212",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 5.8,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778923348.872966-ccqvvo",
+      "timestamp": "2026-05-16T09:22:29.077698",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 13.6,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778923327.489478-7bcbh4",
+      "timestamp": "2026-05-16T09:22:07.571414",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 7.1,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778923264.168492-wwxejc",
+      "timestamp": "2026-05-16T09:21:04.251148",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 8.7,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778923262.226493-c24ogf",
+      "timestamp": "2026-05-16T09:21:02.365580",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 9.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778923170.215741-7jkjdv",
+      "timestamp": "2026-05-16T09:19:30.338241",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 10.6,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778923136.687577-h0jtfk",
+      "timestamp": "2026-05-16T09:18:56.768940",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 6.6,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778923118.034052-avnf22",
+      "timestamp": "2026-05-16T09:18:38.073396",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 5.9,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778923113.241219-3myj01",
+      "timestamp": "2026-05-16T09:18:33.241219",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 6.4,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778922995.235905-iqkijn",
+      "timestamp": "2026-05-16T09:16:35.359561",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 23.9,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778922964.705663-bjykjm",
+      "timestamp": "2026-05-16T09:16:04.745501",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 6.5,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778922934.237715-jxrzyb",
+      "timestamp": "2026-05-16T09:15:34.278515",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 7.4,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778922875.152896-bbt61l",
+      "timestamp": "2026-05-16T09:14:35.246142",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 8.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778922859.116083-uhgalp",
+      "timestamp": "2026-05-16T09:14:19.255557",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 6.4,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778922824.755841-wm1eh6",
+      "timestamp": "2026-05-16T09:13:44.918784",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 33.6,
+      "speed_band": "30_50",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778922785.186392-gq08wc",
+      "timestamp": "2026-05-16T09:13:05.220326",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 7.9,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778922750.074653-urlx0x",
+      "timestamp": "2026-05-16T09:12:30.209985",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 5.7,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778922659.922187-eu3fgi",
+      "timestamp": "2026-05-16T09:11:00.018474",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 6.5,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778922519.747336-0h8p34",
+      "timestamp": "2026-05-16T09:08:43.113486",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 6.9,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778922515.956507-452d1g",
+      "timestamp": "2026-05-16T09:08:36.284223",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 5.9,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778922509.489144-i3guzo",
+      "timestamp": "2026-05-16T09:08:29.612289",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 21.1,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778922434.038374-4n4tfp",
+      "timestamp": "2026-05-16T09:07:14.038374",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 7.2,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778922179.216784-lt07m0",
+      "timestamp": "2026-05-16T09:02:59.341903",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 18.6,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778922177.730865-ieeglq",
+      "timestamp": "2026-05-16T09:02:57.835543",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 19.8,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778922110.296874-1ickqi",
+      "timestamp": "2026-05-16T09:01:50.416088",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 27.5,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778921802.731944-ddtynn",
+      "timestamp": "2026-05-16T08:56:42.812983",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 5.9,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778921765.054156-5i530b",
+      "timestamp": "2026-05-16T08:56:05.054156",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 21.1,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778921719.685821-pkk24d",
+      "timestamp": "2026-05-16T08:55:19.809264",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 16.1,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778921645.135024-qo3uzj",
+      "timestamp": "2026-05-16T08:54:05.368156",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 24.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778921555.76091-ab8xdl",
+      "timestamp": "2026-05-16T08:52:35.803277",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 5.1,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778921524.086019-rjdy4p",
+      "timestamp": "2026-05-16T08:52:04.169595",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 20.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778921455.759351-9hwvun",
+      "timestamp": "2026-05-16T08:50:55.880947",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 5.4,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778921453.274173-41kokz",
+      "timestamp": "2026-05-16T08:50:53.274173",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 12.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778921290.669275-bxdwgl",
+      "timestamp": "2026-05-16T08:48:10.750552",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 6.7,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778921180.145394-em75uw",
+      "timestamp": "2026-05-16T08:46:20.145394",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 6.1,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778921134.402474-bc9qfp",
+      "timestamp": "2026-05-16T08:45:34.561269",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 27.2,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778921124.747993-eckt4z",
+      "timestamp": "2026-05-16T08:45:24.825862",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 5.4,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778921033.012385-cvzt2d",
+      "timestamp": "2026-05-16T08:43:53.092069",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 11.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778920989.606877-ug9iwm",
+      "timestamp": "2026-05-16T08:43:09.702556",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 11.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778920986.82016-o0vfwo",
+      "timestamp": "2026-05-16T08:43:06.945088",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 6.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778920801.505095-86rd99",
+      "timestamp": "2026-05-16T08:40:01.542106",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 7.9,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778920495.96147-3v19qa",
+      "timestamp": "2026-05-16T08:34:56.043261",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 31.5,
+      "speed_band": "30_50",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778920472.394662-qfh9oy",
+      "timestamp": "2026-05-16T08:34:32.516190",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 19.7,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778920457.141461-kul6pc",
+      "timestamp": "2026-05-16T08:34:17.344932",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 7.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778920449.97211-4rob5t",
+      "timestamp": "2026-05-16T08:34:10.070362",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 5.5,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778920449.690776-baez32",
+      "timestamp": "2026-05-16T08:34:09.771275",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 5.9,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778920290.477211-ljqcew",
+      "timestamp": "2026-05-16T08:31:30.557605",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 12.4,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778920281.878049-mpnvxw",
+      "timestamp": "2026-05-16T08:31:22.048673",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 9.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778920259.034627-ewyjhj",
+      "timestamp": "2026-05-16T08:30:59.076561",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 5.6,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778920214.006354-vah750",
+      "timestamp": "2026-05-16T08:30:14.048670",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 7.8,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778920181.924176-iegcqr",
+      "timestamp": "2026-05-16T08:29:41.928645",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 11.4,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778920018.348856-ebpu64",
+      "timestamp": "2026-05-16T08:26:58.406395",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 9.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778919881.574804-nik9y3",
+      "timestamp": "2026-05-16T08:24:41.614724",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 11.1,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778919623.880365-pj10vb",
+      "timestamp": "2026-05-16T08:20:23.959291",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 7.5,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778919595.945767-amwwtm",
+      "timestamp": "2026-05-16T08:19:55.986697",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 9.4,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778919508.896846-cyrc3q",
+      "timestamp": "2026-05-16T08:18:29.018193",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 12.5,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778919409.369492-226y0n",
+      "timestamp": "2026-05-16T08:16:49.411414",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 6.7,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778919377.528897-rpqdpl",
+      "timestamp": "2026-05-16T08:16:17.569641",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 9.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778919364.233218-gr0uk9",
+      "timestamp": "2026-05-16T08:16:04.354248",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 5.5,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778919241.088845-u6eu3b",
+      "timestamp": "2026-05-16T08:14:01.169139",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 22.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778919005.443383-qfy774",
+      "timestamp": "2026-05-16T08:10:05.480072",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 6.4,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778918995.271779-9wpd5a",
+      "timestamp": "2026-05-16T08:09:55.439314",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 37.6,
+      "speed_band": "30_50",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778918917.712437-xjoho0",
+      "timestamp": "2026-05-16T08:08:37.717451",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 22.8,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778918876.605972-e244vm",
+      "timestamp": "2026-05-16T08:07:56.687795",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 15.9,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778918703.426748-n18xqn",
+      "timestamp": "2026-05-16T08:05:03.507966",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 6.5,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778918653.971287-2iz972",
+      "timestamp": "2026-05-16T08:04:13.995494",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 46.1,
+      "speed_band": "30_50",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778918559.892951-nx7qix",
+      "timestamp": "2026-05-16T08:02:39.974864",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 6.9,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778918040.639548-5oeiuf",
+      "timestamp": "2026-05-16T07:54:00.756534",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 18.7,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778917956.57661-5yeggr",
+      "timestamp": "2026-05-16T07:52:36.617263",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 9.8,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778917768.820994-lc8kkg",
+      "timestamp": "2026-05-16T07:49:28.890356",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 6.5,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778917746.275687-2uvg6a",
+      "timestamp": "2026-05-16T07:49:06.359299",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 24.1,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778917720.696035-00yf8w",
+      "timestamp": "2026-05-16T07:48:40.739921",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 8.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778917689.058649-13aqmf",
+      "timestamp": "2026-05-16T07:48:09.112774",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": null,
+      "speed_band": "unknown",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778917584.737268-a5d12q",
+      "timestamp": "2026-05-16T07:46:24.737268",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 9.8,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778917523.08657-kj7i9r",
+      "timestamp": "2026-05-16T07:45:23.163408",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 6.8,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778917108.024016-wph74g",
+      "timestamp": "2026-05-16T07:38:28.122271",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 8.2,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778917012.303233-nznntu",
+      "timestamp": "2026-05-16T07:36:52.344567",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 10.8,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778916922.488071-oo92ic",
+      "timestamp": "2026-05-16T07:35:22.570355",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 8.2,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778916897.695768-g12osj",
+      "timestamp": "2026-05-16T07:34:57.778583",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 25.9,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778916849.235022-repvml",
+      "timestamp": "2026-05-16T07:34:09.490893",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 13.6,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778916801.163369-mqxq76",
+      "timestamp": "2026-05-16T07:33:21.233237",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 22.1,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778916698.490122-ztdoms",
+      "timestamp": "2026-05-16T07:31:38.615636",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 26.2,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778916574.036508-jvb3r3",
+      "timestamp": "2026-05-16T07:29:34.075117",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": null,
+      "speed_band": "unknown",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778916511.64556-tn34y7",
+      "timestamp": "2026-05-16T07:28:31.686411",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 11.7,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778916495.890035-cnqbg0",
+      "timestamp": "2026-05-16T07:28:15.970918",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 20.6,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778916439.354099-4ea5if",
+      "timestamp": "2026-05-16T07:27:19.435334",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 10.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778916416.925316-5vk1ki",
+      "timestamp": "2026-05-16T07:26:56.954324",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 12.4,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778916251.375043-ppo4rz",
+      "timestamp": "2026-05-16T07:24:11.501047",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 26.7,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778916143.450703-m5fygv",
+      "timestamp": "2026-05-16T07:22:23.466691",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 9.4,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778915780.363785-2eib3l",
+      "timestamp": "2026-05-16T07:16:20.405488",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 9.6,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778915520.378501-87soms",
+      "timestamp": "2026-05-16T07:12:00.496034",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 5.1,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778915441.74599-9ah5je",
+      "timestamp": "2026-05-16T07:10:41.829126",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 23.1,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778915413.439956-0dfx4o",
+      "timestamp": "2026-05-16T07:10:13.481804",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 14.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778915232.760649-on70ye",
+      "timestamp": "2026-05-16T07:07:12.773024",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 5.2,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778914906.888062-vzwbji",
+      "timestamp": "2026-05-16T07:01:47.011517",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 43.0,
+      "speed_band": "30_50",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778913685.974525-0hmqq6",
+      "timestamp": "2026-05-16T06:41:26.096556",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 5.5,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778913566.951089-kelqdo",
+      "timestamp": "2026-05-16T06:39:27.062065",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": null,
+      "speed_band": "unknown",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778912937.171121-g7c0zq",
+      "timestamp": "2026-05-16T06:28:57.213579",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 6.4,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778912915.277232-g7i0xd",
+      "timestamp": "2026-05-16T06:28:35.320290",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 5.5,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778912678.081669-9r2rb8",
+      "timestamp": "2026-05-16T06:24:38.207078",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 14.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778912544.908658-27mw8c",
+      "timestamp": "2026-05-16T06:22:24.950320",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 21.4,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778912358.455446-un4tk8",
+      "timestamp": "2026-05-16T06:19:18.518748",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 16.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778911337.896656-lzt5jm",
+      "timestamp": "2026-05-16T06:02:18.560039",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 5.4,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778911117.623128-1ffc7c",
+      "timestamp": "2026-05-16T05:58:37.682426",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 5.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778910796.470465-1nd2g7",
+      "timestamp": "2026-05-16T05:53:16.594641",
+      "type": "motorcycle",
+      "direction": "outbound",
+      "speed_kmh": 13.6,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778910637.957071-biezzw",
+      "timestamp": "2026-05-16T05:50:38.111413",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 32.4,
+      "speed_band": "30_50",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778909466.465965-mvp0gy",
+      "timestamp": "2026-05-16T05:31:06.719917",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 7.4,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778909455.032058-dp8466",
+      "timestamp": "2026-05-16T05:30:55.161542",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 7.4,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778908178.959612-gytu6e",
+      "timestamp": "2026-05-16T05:09:39.054596",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 14.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778907523.741437-odydld",
+      "timestamp": "2026-05-16T04:58:43.914036",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 22.1,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778906684.677855-6wykh5",
+      "timestamp": "2026-05-16T04:44:44.682772",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 18.5,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778906397.433772-9pbler",
+      "timestamp": "2026-05-16T04:39:57.516698",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 16.2,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778906396.76194-14jwv6",
+      "timestamp": "2026-05-16T04:39:56.804292",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 29.2,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778905853.7018-e2mmil",
+      "timestamp": "2026-05-16T04:30:53.701800",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 20.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778905853.292223-u72puf",
+      "timestamp": "2026-05-16T04:30:53.416604",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 48.1,
+      "speed_band": "30_50",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778905354.404738-173c2f",
+      "timestamp": "2026-05-16T04:22:34.581402",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 46.9,
+      "speed_band": "30_50",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778905059.455975-ji6t4j",
+      "timestamp": "2026-05-16T04:17:39.539612",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 7.8,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778904857.207797-d038ym",
+      "timestamp": "2026-05-16T04:14:17.332371",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 11.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778904803.853292-80r94y",
+      "timestamp": "2026-05-16T04:13:23.896209",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 12.9,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778904713.841189-v5k8je",
+      "timestamp": "2026-05-16T04:11:53.970669",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 12.4,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778900994.039761-remcow",
+      "timestamp": "2026-05-16T03:09:54.125249",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 6.6,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778899546.025872-e881f7",
+      "timestamp": "2026-05-16T02:45:46.030835",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 15.7,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778898770.1996-sgvo8a",
+      "timestamp": "2026-05-16T02:32:50.315741",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 6.9,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778898311.733584-bw0o3g",
+      "timestamp": "2026-05-16T02:25:11.818766",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 6.4,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778898094.230023-xqiyoe",
+      "timestamp": "2026-05-16T02:21:34.313847",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 15.1,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778897893.281299-xfe9z7",
+      "timestamp": "2026-05-16T02:18:13.367404",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 8.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778897573.269306-nztr2m",
+      "timestamp": "2026-05-16T02:12:53.269306",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 6.9,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778896237.813724-ot3mqg",
+      "timestamp": "2026-05-16T01:50:38.024363",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 16.5,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778896226.324859-jfyjox",
+      "timestamp": "2026-05-16T01:50:26.409729",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 7.2,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778895518.222091-tfbm56",
+      "timestamp": "2026-05-16T01:38:38.312833",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 13.6,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778895253.656166-43wg66",
+      "timestamp": "2026-05-16T01:34:13.835867",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 13.1,
+      "speed_band": "over_70",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778895250.026277-i7odwj",
+      "timestamp": "2026-05-16T01:34:10.079980",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 7.7,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778895172.08755-3yew1v",
+      "timestamp": "2026-05-16T01:32:52.137812",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 38.1,
+      "speed_band": "30_50",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778892651.725707-adk39c",
+      "timestamp": "2026-05-16T00:50:51.725707",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 5.1,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778892182.274305-nlun88",
+      "timestamp": "2026-05-16T00:43:02.458841",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 7.2,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778892181.676547-emyxke",
+      "timestamp": "2026-05-16T00:43:01.761689",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 6.6,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778892143.046366-8vncv9",
+      "timestamp": "2026-05-16T00:42:23.201294",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 9.7,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778889006.309716-3f0wf6",
+      "timestamp": "2026-05-15T23:50:06.309716",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 6.8,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778888972.607254-ckbimo",
+      "timestamp": "2026-05-15T23:49:32.733446",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 6.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778886747.678228-rjjqej",
+      "timestamp": "2026-05-15T23:12:27.849929",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 8.7,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778885840.564704-i3fuh1",
+      "timestamp": "2026-05-15T22:57:20.639227",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 16.7,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778885105.916997-be6cdr",
+      "timestamp": "2026-05-15T22:45:06.004609",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 10.8,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778884202.774227-9wojzc",
+      "timestamp": "2026-05-15T22:30:03.033483",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 24.6,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778884198.876805-f0xswm",
+      "timestamp": "2026-05-15T22:29:59.049055",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 30.9,
+      "speed_band": "30_50",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778884045.767475-1rc3ky",
+      "timestamp": "2026-05-15T22:27:25.940976",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 7.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778883480.623239-azafpf",
+      "timestamp": "2026-05-15T22:18:00.754010",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 9.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778883101.173956-exg9r3",
+      "timestamp": "2026-05-15T22:11:41.345079",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 15.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778882140.485155-cqhbu3",
+      "timestamp": "2026-05-15T21:55:40.742717",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 11.9,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778881708.766936-qwdi56",
+      "timestamp": "2026-05-15T21:48:28.853961",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 12.5,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778881104.302176-po5orv",
+      "timestamp": "2026-05-15T21:38:24.302176",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 14.8,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778878756.500521-3ihar4",
+      "timestamp": "2026-05-15T20:59:16.762271",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 6.5,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778878570.172538-u3ef70",
+      "timestamp": "2026-05-15T20:56:10.341737",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 35.2,
+      "speed_band": "30_50",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778878423.855218-0e80dd",
+      "timestamp": "2026-05-15T20:53:43.943256",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 6.5,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778878199.665645-42j2wi",
+      "timestamp": "2026-05-15T20:49:59.890966",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 11.2,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778878194.647956-30m6td",
+      "timestamp": "2026-05-15T20:49:54.781050",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 7.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778878123.657495-jjjhf5",
+      "timestamp": "2026-05-15T20:48:43.872319",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 15.8,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778878122.236763-gyreci",
+      "timestamp": "2026-05-15T20:48:42.236763",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 45.0,
+      "speed_band": "30_50",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778877297.968452-i2u0go",
+      "timestamp": "2026-05-15T20:34:58.027329",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 12.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778877295.37392-w4ycej",
+      "timestamp": "2026-05-15T20:34:55.418483",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 9.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778877224.317712-l428zn",
+      "timestamp": "2026-05-15T20:33:44.554287",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 19.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778877207.468843-n7vjti",
+      "timestamp": "2026-05-15T20:33:27.557990",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 9.5,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778877125.656699-sikrur",
+      "timestamp": "2026-05-15T20:32:05.742581",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 14.7,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778876442.654741-ol2lnr",
+      "timestamp": "2026-05-15T20:20:42.742569",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 10.1,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778876366.174326-f6ija9",
+      "timestamp": "2026-05-15T20:19:26.263195",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 8.9,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778876129.47732-6jdmq0",
+      "timestamp": "2026-05-15T20:15:29.563387",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 22.6,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778875909.089058-volv5a",
+      "timestamp": "2026-05-15T20:11:49.134436",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 6.0,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778875756.761111-get2zr",
+      "timestamp": "2026-05-15T20:09:16.847238",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 5.6,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778875644.743374-do43id",
+      "timestamp": "2026-05-15T20:07:24.873152",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 17.8,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778875606.45274-pw46tt",
+      "timestamp": "2026-05-15T20:06:46.582437",
+      "type": "car",
+      "direction": "inbound",
+      "speed_kmh": 7.8,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778875476.474773-bp4qx5",
+      "timestamp": "2026-05-15T20:04:36.560664",
+      "type": "car",
+      "direction": "outbound",
+      "speed_kmh": 8.8,
+      "speed_band": "under_30",
+      "camera": "front"
+    },
+    {
+      "event_id": "1778874862.279927-l33tfd",
+      "timestamp": "2026-05-15T19:54:22.368741",
+      "type": "car",
+      "direction": "unknown",
+      "speed_kmh": 13.3,
+      "speed_band": "under_30",
+      "camera": "front"
+    }
+  ]
+}

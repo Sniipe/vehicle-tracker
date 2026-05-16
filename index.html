@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vehicle Tracker</title>
+<style>
+  :root {
+    --bg: #0f1117; --surface: #1a1d27; --border: #2a2d3a;
+    --text: #e2e8f0; --muted: #8892a4; --accent: #6366f1;
+    --green: #22c55e; --amber: #f59e0b; --red: #ef4444; --blue: #3b82f6;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--bg); color: var(--text); font-family: system-ui, -apple-system, sans-serif;
+         font-size: 14px; padding: 1.5rem; min-height: 100vh; }
+  h1 { font-size: 1.4rem; font-weight: 700; }
+  .header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem;
+            flex-wrap: wrap; gap: 0.7rem; }
+  .header .meta { color: var(--muted); font-size: 0.85rem; display: flex; align-items: center; gap: 0.75rem; }
+
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+           gap: 0.7rem; margin-bottom: 1.2rem; }
+  .card { background: var(--surface); border: 1px solid var(--border);
+          border-radius: 8px; padding: 0.9rem 1rem; }
+  .card .label { color: var(--muted); font-size: 0.72rem; text-transform: uppercase;
+                 letter-spacing: 0.05em; }
+  .card .value { font-size: 1.7rem; font-weight: 700; margin-top: 0.2rem; }
+  .card .sub { color: var(--muted); font-size: 0.78rem; margin-top: 0.1rem; }
+  .card.green  .value { color: var(--green); }
+  .card.blue   .value { color: var(--blue); }
+  .card.amber  .value { color: var(--amber); }
+  .card.red    .value { color: var(--red); }
+  .card.accent .value { color: var(--accent); }
+
+  .panel { background: var(--surface); border: 1px solid var(--border);
+           border-radius: 10px; padding: 1rem 1.2rem; margin-bottom: 1.2rem; }
+  .panel h2 { font-size: 0.78rem; color: var(--muted); text-transform: uppercase;
+              letter-spacing: 0.06em; margin-bottom: 0.8rem; font-weight: 600; }
+  .hourly { display: flex; gap: 2px; height: 50px; align-items: flex-end;
+            margin-top: 0.4rem; padding: 0.3rem 0; }
+  .hourly .bar { flex: 1; background: var(--accent); min-height: 2px;
+                 border-radius: 2px 2px 0 0; opacity: 0.7; }
+  .hourly-labels { display: flex; justify-content: space-between;
+                   color: var(--muted); font-size: 0.7rem; margin-top: 0.3rem; }
+
+  .recent { background: var(--surface); border: 1px solid var(--border);
+            border-radius: 10px; padding: 1rem 1.2rem; }
+  .recent-header { display: flex; flex-wrap: wrap; align-items: center; gap: 0.7rem;
+                   margin-bottom: 0.8rem; }
+  .recent-header h2 { font-size: 0.78rem; color: var(--muted); text-transform: uppercase;
+                      letter-spacing: 0.06em; margin-right: auto; }
+  .recent-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+                 gap: 0.8rem; }
+
+  .ctrl-select { background: #14171f; border: 1px solid var(--border);
+                 color: var(--text); border-radius: 5px; padding: 0.32rem 0.55rem;
+                 font-size: 0.78rem; cursor: pointer; outline: none; }
+  .ctrl-select:hover, .ctrl-select:focus { border-color: var(--accent); }
+
+  .page-info { color: var(--muted); font-size: 0.75rem; white-space: nowrap; }
+  .pagination { display: flex; gap: 0.5rem; align-items: center; }
+  .pagination button { background: var(--border); color: var(--text); border: 0;
+                       border-radius: 5px; padding: 0.3rem 0.8rem; cursor: pointer; font-size: 0.75rem; }
+  .pagination button:hover:not(:disabled) { background: var(--accent); }
+  .pagination button:disabled { opacity: 0.35; cursor: default; }
+
+  .det { background: #14171f; border: 1px solid var(--border); border-radius: 8px;
+         overflow: hidden; display: flex; flex-direction: column; }
+  .det.flagged { border-color: var(--red); }
+  .det img { width: 100%; height: 140px; object-fit: cover; background: #000;
+             cursor: pointer; transition: transform 0.2s; }
+  .det img:hover { transform: scale(1.02); }
+  .det .meta { padding: 0.6rem 0.8rem; }
+  .det .row1 { display: flex; justify-content: space-between; align-items: baseline;
+               margin-bottom: 0.2rem; }
+  .det .time { color: var(--muted); font-size: 0.78rem; }
+  .det .speed { font-weight: 700; font-size: 1rem; }
+  .det.fast .speed { color: var(--red); }
+  .det .row2 { display: flex; gap: 0.4rem; font-size: 0.75rem; color: var(--muted); }
+  .badge { background: var(--border); padding: 0.1rem 0.5rem; border-radius: 10px; }
+  .badge.in   { background: rgba(34,197,94,0.2);  color: var(--green); }
+  .badge.out  { background: rgba(59,130,246,0.2); color: var(--blue); }
+  .badge.unk  { background: rgba(136,146,164,0.2); color: var(--muted); }
+  .badge.flag { background: rgba(239,68,68,0.2);  color: var(--red); }
+  .empty { color: var(--muted); text-align: center; padding: 2rem; grid-column: 1/-1; }
+
+  .modal-overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.88);
+                   display: none; align-items: center; justify-content: center; z-index: 200; }
+  .modal-overlay.open { display: flex; }
+  .modal-box { background: var(--surface); border: 1px solid var(--border);
+               border-radius: 12px; padding: 1.2rem; width: min(920px, 96vw); }
+  .modal-head { display: flex; justify-content: space-between; align-items: center;
+                margin-bottom: 0.75rem; font-weight: 600; }
+  .modal-close { background: none; border: 0; color: var(--muted); cursor: pointer;
+                 font-size: 1.3rem; padding: 0.1rem 0.4rem; border-radius: 4px; line-height: 1; }
+  .modal-close:hover { background: var(--border); color: var(--text); }
+
+  footer { text-align: center; color: var(--muted); margin-top: 2rem; font-size: 0.78rem; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <h1>🚗 Vehicle Tracker</h1>
+  <div class="meta">
+    <select id="dateFilter" class="ctrl-select">
+      <option value="all">All time</option>
+    </select>
+    <span id="updatedAt">loading…</span>
+  </div>
+</div>
+
+<!-- Stats cards -->
+<div class="cards">
+  <div class="card accent">
+    <div class="label">Detections</div>
+    <div class="value" id="statTotal">—</div>
+    <div class="sub" id="statRange">—</div>
+  </div>
+  <div class="card green">
+    <div class="label">Inbound</div>
+    <div class="value" id="statIn">—</div>
+    <div class="sub" id="statInPct">—</div>
+  </div>
+  <div class="card blue">
+    <div class="label">Outbound</div>
+    <div class="value" id="statOut">—</div>
+    <div class="sub" id="statOutPct">—</div>
+  </div>
+  <div class="card amber">
+    <div class="label">Avg Speed</div>
+    <div class="value" id="statAvg">—</div>
+    <div class="sub">km/h</div>
+  </div>
+  <div class="card red">
+    <div class="label">Max Speed</div>
+    <div class="value" id="statMax">—</div>
+    <div class="sub">km/h</div>
+  </div>
+  <div class="card red">
+    <div class="label">Over Limit</div>
+    <div class="value" id="statFlag">—</div>
+    <div class="sub" id="statLimit">—</div>
+  </div>
+</div>
+
+<!-- Hourly chart -->
+<div class="panel">
+  <h2 id="hourlyTitle">Hourly distribution</h2>
+  <div class="hourly" id="hourly"></div>
+  <div class="hourly-labels"><span>00</span><span>06</span><span>12</span><span>18</span><span>23</span></div>
+</div>
+
+<!-- Snapshot modal -->
+<div class="modal-overlay" id="snapModal" onclick="closeSnap(event)">
+  <div class="modal-box">
+    <div class="modal-head">
+      <span id="snapTitle">Snapshot</span>
+      <button class="modal-close" onclick="closeSnap()">✕</button>
+    </div>
+    <img id="snapImg" src="" alt="snapshot" style="width:100%;border-radius:6px;display:block;max-height:75vh;object-fit:contain;">
+  </div>
+</div>
+
+<!-- Detection grid -->
+<div class="recent">
+  <div class="recent-header">
+    <h2>Detections</h2>
+    <select id="sortBy" class="ctrl-select">
+      <option value="time_desc">Newest first</option>
+      <option value="time_asc">Oldest first</option>
+      <option value="speed_desc">Speed: high → low</option>
+      <option value="speed_asc">Speed: low → high</option>
+      <option value="direction_in">Inbound first</option>
+      <option value="direction_out">Outbound first</option>
+    </select>
+    <span class="page-info" id="pageInfo"></span>
+    <div class="pagination">
+      <button id="prevPage" onclick="changePage(-1)" disabled>← Prev</button>
+      <button id="nextPage" onclick="changePage(1)"  disabled>Next →</button>
+    </div>
+  </div>
+  <div class="recent-list" id="recent">
+    <div class="empty">loading…</div>
+  </div>
+</div>
+
+<footer>vehicle-tracker · published <span id="publishedAt">—</span></footer>
+
+<script>
+const PER_PAGE = 24;
+
+let allDetections = [];
+let speedLimit = 50;
+let currentDate = 'all';
+let currentSort = 'time_desc';
+let currentPage = 1;
+
+// ── Helpers ──────────────────────────────────────────────────────────────────
+
+function localTime(iso) {
+  if (!iso) return '—';
+  const s = /[Z+\-]\d*$/.test(iso) ? iso : iso + 'Z';
+  return new Date(s).toLocaleTimeString([], {hour:'2-digit', minute:'2-digit', second:'2-digit', hour12:false});
+}
+function localDate(iso) {
+  if (!iso) return '—';
+  const s = /[Z+\-]\d*$/.test(iso) ? iso : iso + 'Z';
+  return new Date(s).toLocaleDateString();
+}
+function isoDateKey(iso) {
+  if (!iso) return '';
+  const s = /[Z+\-]\d*$/.test(iso) ? iso : iso + 'Z';
+  const d = new Date(s);
+  // YYYY-MM-DD in LOCAL time so the date filter matches the user's calendar
+  return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+}
+function dirBadge(d) {
+  if (d === 'inbound')  return '<span class="badge in">↙ inbound</span>';
+  if (d === 'outbound') return '<span class="badge out">↗ outbound</span>';
+  return '<span class="badge unk">unknown</span>';
+}
+function sortDetections(rows, key) {
+  const r = [...rows];
+  switch (key) {
+    case 'time_asc':      return r.sort((a,b) => a.timestamp.localeCompare(b.timestamp));
+    case 'time_desc':     return r.sort((a,b) => b.timestamp.localeCompare(a.timestamp));
+    case 'speed_desc':    return r.sort((a,b) => (b.speed_kmh ?? -1) - (a.speed_kmh ?? -1));
+    case 'speed_asc':     return r.sort((a,b) => (a.speed_kmh ?? 1e9) - (b.speed_kmh ?? 1e9));
+    case 'direction_in':  return r.sort((a,b) => (b.direction === 'inbound')  - (a.direction === 'inbound')  || b.timestamp.localeCompare(a.timestamp));
+    case 'direction_out': return r.sort((a,b) => (b.direction === 'outbound') - (a.direction === 'outbound') || b.timestamp.localeCompare(a.timestamp));
+    default:              return r;
+  }
+}
+function filteredDetections() {
+  if (currentDate === 'all') return allDetections;
+  return allDetections.filter(d => isoDateKey(d.timestamp) === currentDate);
+}
+
+// ── Modal ────────────────────────────────────────────────────────────────────
+
+function openSnap(eventId, label, ev) {
+  ev.stopPropagation();
+  document.getElementById('snapTitle').textContent = `Snapshot — ${label}`;
+  document.getElementById('snapImg').src = `snapshots/${eventId}.jpg`;
+  document.getElementById('snapModal').classList.add('open');
+}
+function closeSnap(ev) {
+  if (ev && ev.target !== document.getElementById('snapModal') &&
+      !ev.target.closest('.modal-close')) return;
+  document.getElementById('snapModal').classList.remove('open');
+  document.getElementById('snapImg').src = '';
+}
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeSnap(); });
+
+// ── Rendering ────────────────────────────────────────────────────────────────
+
+function detCard(d) {
+  const fast  = d.speed_kmh != null && d.speed_kmh > speedLimit;
+  const speed = d.speed_kmh != null ? d.speed_kmh.toFixed(1) + ' km/h' : 'speed N/A';
+  const flagBadge = fast ? '<span class="badge flag">⚠ over limit</span>' : '';
+  const tsLabel = `${localDate(d.timestamp)} ${localTime(d.timestamp)}`;
+  return `
+    <div class="det ${fast ? 'flagged fast' : ''}" data-event-id="${d.event_id}">
+      <img src="snapshots/${d.event_id}.jpg" alt="snapshot" loading="lazy"
+           onclick="openSnap('${d.event_id}','${tsLabel}',event)"
+           onerror="this.style.minHeight='60px';this.style.background='#11131a';this.removeAttribute('src');this.onclick=null;this.style.cursor='default'">
+      <div class="meta">
+        <div class="row1">
+          <span class="time">${tsLabel}</span>
+          <span class="speed">${speed}</span>
+        </div>
+        <div class="row2">
+          <span class="badge">${d.type}</span>
+          ${dirBadge(d.direction)}
+          ${flagBadge}
+        </div>
+      </div>
+    </div>`;
+}
+
+function renderStats(rows) {
+  const speeds  = rows.map(r => r.speed_kmh).filter(s => s != null);
+  const inbound  = rows.filter(r => r.direction === 'inbound').length;
+  const outbound = rows.filter(r => r.direction === 'outbound').length;
+  const flagged  = rows.filter(r => r.speed_kmh != null && r.speed_kmh > speedLimit).length;
+
+  document.getElementById('statTotal').textContent = rows.length;
+  document.getElementById('statIn').textContent    = inbound;
+  document.getElementById('statOut').textContent   = outbound;
+  document.getElementById('statFlag').textContent  = flagged;
+  document.getElementById('statLimit').textContent = `over ${speedLimit} km/h`;
+
+  document.getElementById('statAvg').textContent = speeds.length
+    ? (speeds.reduce((a,b) => a + b, 0) / speeds.length).toFixed(1) : '—';
+  document.getElementById('statMax').textContent = speeds.length
+    ? Math.max(...speeds).toFixed(1) : '—';
+
+  const pct = n => rows.length ? `${(n/rows.length*100).toFixed(0)}%` : '—';
+  document.getElementById('statInPct').textContent  = pct(inbound)  + ' of total';
+  document.getElementById('statOutPct').textContent = pct(outbound) + ' of total';
+
+  document.getElementById('statRange').textContent =
+    currentDate === 'all' ? 'across all days' : `on ${currentDate}`;
+
+  // Hourly chart
+  const hourly = new Array(24).fill(0);
+  for (const r of rows) {
+    const s = /[Z+\-]\d*$/.test(r.timestamp) ? r.timestamp : r.timestamp + 'Z';
+    const h = new Date(s).getHours();
+    if (h >= 0 && h < 24) hourly[h]++;
+  }
+  const max = Math.max(...hourly, 1);
+  document.getElementById('hourly').innerHTML = hourly.map(v =>
+    `<div class="bar" style="height:${(v/max*100).toFixed(1)}%" title="${v}"></div>`
+  ).join('');
+  document.getElementById('hourlyTitle').textContent =
+    currentDate === 'all' ? 'Hourly distribution (all days)' : `Hourly distribution — ${currentDate}`;
+}
+
+function renderDetections(rows) {
+  const sorted = sortDetections(rows, currentSort);
+  const total  = sorted.length;
+  const totalPages = Math.max(1, Math.ceil(total / PER_PAGE));
+  if (currentPage > totalPages) currentPage = totalPages;
+  const offset = (currentPage - 1) * PER_PAGE;
+  const slice  = sorted.slice(offset, offset + PER_PAGE);
+
+  const list = document.getElementById('recent');
+  list.innerHTML = slice.length === 0
+    ? '<div class="empty">no detections</div>'
+    : slice.map(detCard).join('');
+
+  const from = total === 0 ? 0 : offset + 1;
+  const to   = Math.min(offset + PER_PAGE, total);
+  document.getElementById('pageInfo').textContent =
+    total === 0 ? '' : `${from}–${to} of ${total} · page ${currentPage} of ${totalPages}`;
+  document.getElementById('prevPage').disabled = currentPage <= 1;
+  document.getElementById('nextPage').disabled = currentPage >= totalPages;
+}
+
+function renderAll() {
+  const rows = filteredDetections();
+  renderStats(rows);
+  renderDetections(rows);
+}
+
+function changePage(delta) {
+  const rows = filteredDetections();
+  const totalPages = Math.max(1, Math.ceil(rows.length / PER_PAGE));
+  const p = currentPage + delta;
+  if (p >= 1 && p <= totalPages) {
+    currentPage = p;
+    renderDetections(rows);
+  }
+}
+
+// ── Init: fetch data.json, populate date filter, render ──────────────────────
+
+document.getElementById('sortBy').addEventListener('change', e => {
+  currentSort = e.target.value;
+  currentPage = 1;
+  renderDetections(filteredDetections());
+});
+document.getElementById('dateFilter').addEventListener('change', e => {
+  currentDate = e.target.value;
+  currentPage = 1;
+  renderAll();
+});
+
+fetch('data.json', { cache: 'no-cache' })
+  .then(r => r.json())
+  .then(data => {
+    allDetections = data.detections || [];
+    speedLimit = data.speed_limit ?? 50;
+
+    // Build date filter from unique dates
+    const dates = [...new Set(allDetections.map(d => isoDateKey(d.timestamp)))]
+      .filter(Boolean).sort().reverse();
+    const sel = document.getElementById('dateFilter');
+    for (const d of dates) {
+      const opt = document.createElement('option');
+      opt.value = d;
+      opt.textContent = d;
+      sel.appendChild(opt);
+    }
+
+    const generated = new Date(data.generated_at);
+    document.getElementById('updatedAt').textContent  = `published ${generated.toLocaleString()}`;
+    document.getElementById('publishedAt').textContent = generated.toLocaleString();
+
+    renderAll();
+  })
+  .catch(e => {
+    document.getElementById('recent').innerHTML =
+      `<div class="empty">failed to load data: ${e.message}</div>`;
+    document.getElementById('updatedAt').textContent = 'data unavailable';
+  });
+</script>
+
+</body>
+</html>
